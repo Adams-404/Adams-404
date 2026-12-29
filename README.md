@@ -1,6 +1,6 @@
-<img align="right" src="./assets/companion.gif" width="110" alt="Animated lab companion" />
+<img align="right" src="./assets/companion-v2.gif" width="115" alt="Animated lab companion" />
 
-# Muhammad Adamu Aliyu
+### Muhammad Adamu Aliyu
 
 **Software Engineer · Applied AI & ML · Computational Biology**
 
