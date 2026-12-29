@@ -1,4 +1,4 @@
-<img align="right" src="./assets/aiko-companion.gif" width="115" alt="Aiko — MICROTRACE lab companion" />
+<img align="right" src="./assets/companion.gif" width="110" alt="Animated lab companion" />
 
 # Muhammad Adamu Aliyu
 
